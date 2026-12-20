@@ -1,4 +1,4 @@
 interface:
   display_name: "Game Narrative · 游戏剧本创作"
-  short_description: "写游戏场景与对白，按需试读角色声音、叙事信息和分支后果"
-  default_prompt: "用 $game-narrative 帮我处理这场戏，沿用作品的创作意图和交付形式。"
+  short_description: "Write game scenes, test voices, and trace story branches"
+  default_prompt: "Use $game-narrative to read this scene along the player's chosen route and tell me where you first lost the thread."

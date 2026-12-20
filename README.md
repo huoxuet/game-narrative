@@ -1,65 +1,67 @@
-# Game Narrative · 游戏剧本创作
+# Game Narrative
 
-一份用来写游戏场景、对戏和审读分支的 [Agent Skill](https://agentskills.io/specification)。可以直接写一句台词，也可以跟着一名玩家走完整条故事线。
+**English** · [简体中文](README.zh-CN.md)
 
-[读核心](skills/game-narrative/SKILL.md) · [看一次长篇改稿的得失](skills/game-narrative/references/field-notes.md) · [English quick start](#english-quick-start) · [MIT](LICENSE)
+An [Agent Skill](https://agentskills.io/specification) for writing game dialogue, directing a cast, and finding the line that only makes sense if you played the other route.
 
-## 如果三个人故意说得一模一样呢？
+[Read the skill](skills/game-narrative/SKILL.md) · [Use it in a project](#use-it-in-a-project) · [Field notes](skills/game-narrative/references/en/field-notes.md) · [MIT](LICENSE)
 
-一次试读里，作者只要六行电梯屏幕上的对话。三位接线员共用一套话术。玩家离开电梯时，仍不该确定他们是不是同一个人。
+## Would you keep the third mug?
 
-> 01 号接线员　您好，请报出您的出生星。<br>
-> 01 号接线员　地球。抱歉，您先说。<br>
-> 02 号接线员　您好，请报出您的出生星。<br>
-> 02 号接线员　这次我等您说完。<br>
-> 03 号接线员　您好，请报出您的出生星。<br>
-> 03 号接线员　您也记得地球吗？
+Your brother Cal has been living in your mother's house for six years. You've been away for all six. It's the morning after her funeral, and you've come to help him pack.
 
-在这场戏里，把三个人的口吻拉开，谜面就破了。
-
-`game-narrative` 把这种判断交给作品本身。它没有默认文风、固定角色表或规定的审稿轮数。一位作者就能用。需要另一双眼睛时，再找适合这场戏的读者。
-
-## 只在选中的项目使用
-
-可以直接阅读下面的参考页，无需安装。若使用 Codex，下载本仓库，把 [skills/game-narrative](skills/game-narrative) 整个文件夹复制到目标游戏仓库的 `.agents/skills/` 下。保留目录结构，目标文件应为 `.agents/skills/game-narrative/SKILL.md`。若已有同名目录，先比较本地改动。
-
-在目标项目里用 `$game-narrative` 点名。项目级发现范围见 [Codex 的 Skills 文档](https://learn.chatgpt.com/docs/build-skills)。仓库未包含自动安装程序，也不需要专用引擎、脚本或第三方服务。
-
-## 可以从这几句话开始
-
-**写一场戏**
-
-> $game-narrative 两名退休魔术师争夺一家小剧场唯一的周末档期。两个人都爱长篇大论。保留他们的卖弄，写到售票员第一次插上话为止。
-
-**检查人物**
-
-> $game-narrative 两人说话听着不一样，我却怀疑他们遇事总做相同的选择。只读我贴的两场，指出支持或反驳这个猜想的地方，先别改稿。
-
-**查一条分支**
-
-> $game-narrative 只沿着没去过码头的路线读。告诉我，你第一次需要借用另一条路的信息，才能明白眼前发生了什么，是在哪儿？
-
-## 遇到问题再打开
-
-| 眼下的问题 | 参考页 |
+| Use your old key | Knock |
 | --- | --- |
-| 每句话都懂，连起来却跟丢了 | [定位问题](skills/game-narrative/references/diagnosis.md) |
-| 多人写了一轮，合稿后又像同一支笔 | [分工、交接和成本](skills/game-narrative/references/authorship.md) |
-| 想试人物经历、表演节奏或其他文学参照 | [声音实验](skills/game-narrative/references/experiments.md) |
-| 角色记得玩家在这条路上没做过的事 | [路径与知情](skills/game-narrative/references/paths.md) |
-| 改过的戏好像更流畅，却丢了些什么 | [独立试读](skills/game-narrative/references/reading.md) |
-| 想知道哪些试验曾经误导作者 | [实践记录及局限](skills/game-narrative/references/field-notes.md) |
+| The lock sticks. You lift the door a little, the way you used to. | You hear a chair scrape across the kitchen floor. |
+| From the kitchen, Cal calls, “Mum?” | Cal opens the door. “What are you knocking for?” |
 
-## English quick start
+Both paths lead to the kitchen. Cal puts the kettle on. He gets three mugs down from the shelf.
 
-Game Narrative is a text-only skill for writing scenes, comparing character voices and reviewing the consequences of player choices. The guides are in Chinese. Ask for the scene or review in the language of your game.
+If you knocked, this might be the first time you've seen him forget. If you used the key, you've caught him twice in thirty seconds. Maybe you want that second mistake to hurt. Maybe you'd cut it.
 
-Copy [skills/game-narrative](skills/game-narrative) into the chosen project's `.agents/skills/` directory. In Codex, try this request.
+Or give the player a chance to put one mug back before Cal turns around.
 
-> $game-narrative Read only the route where I missed the ferry. Where does my companion first assume I saw something on board? Give me the line and your reading of it. Leave the script untouched.
+That's the kind of decision this skill can help you make. You can ask for a scene, a second reading, or a check on one branch. You decide how much of the work to hand over.
 
-## 参与改进
+## Try it on a scene
 
-欢迎用自创的小场景提交建议。尤其想看到反例，比如一种办法何时反而损害了作品，或一条原先看似合理的要求删掉以后，人物怎样活了过来。请勿提交未获授权的剧本、会话记录或个人信息。
+**Write the playable moment**
+
+> $game-narrative It's the morning after Mum's funeral. I've come home to help my brother Cal pack. If I use my old key, he calls out “Mum?” If I knock, he asks why I'm knocking. Either way, he makes tea for three. Give me two things the player can do with the spare mug. Write the interaction text and Cal's response. One camera angle, no new voice lines.
+
+For the next two prompts, paste your scene or scenes after the request.
+
+**Listen for the writer behind the cast**
+
+> $game-narrative My crew all have different vocabularies, but every argument ends with someone making a devastatingly fair point. Read the scene below. Where did you first know how the argument would end? Leave the dialogue alone.
+
+**Follow one save file**
+
+> $game-narrative In this run I sold the radio before the storm. Read the two scenes below. Mark the first place the story assumes I heard the evacuation order. Check whether I could have learned it another way.
+
+## Use it in a project
+
+The guides below work as standalone reading. To use the skill in **one Codex project**, download or clone this repository and copy the entire [skills/game-narrative](skills/game-narrative) folder into that project's `.agents/skills/` directory. Check for local edits before replacing an existing copy.
+
+The entry point should now be `.agents/skills/game-narrative/SKILL.md`. Open the project in Codex and mention `$game-narrative` in your request. See [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills) for details.
+
+One copy includes both English and Chinese guides. Write in the language of your game. The package contains text and metadata only. You can use it solo, without a particular engine or a team of agents.
+
+## At the writing desk
+
+Pick a question, or go straight to writing.
+
+| What are you trying to figure out? | Open |
+| --- | --- |
+| Where did the player lose the thread? | [Finding the first wrong turn](skills/game-narrative/references/en/diagnosis.md) |
+| How do we share a scene without polishing out the differences? | [Working with other writers](skills/game-narrative/references/en/authorship.md) |
+| What else could this character sound like? | [Voice experiments](skills/game-narrative/references/en/experiments.md) |
+| Can a companion remember something the player skipped? | [What survives a branch](skills/game-narrative/references/en/paths.md) |
+| Did the rewrite cost us a better moment? | [Getting a fresh read](skills/game-narrative/references/en/reading.md) |
+| What happened when we started scoring character voices? | [Field notes from a long script](skills/game-narrative/references/en/field-notes.md) |
+
+## Contributing
+
+A particularly useful contribution is a small scene that breaks a piece of advice here. Tell us what you wanted the player to feel, what you tried, and which part of the advice got in the way. Invent a new example if you can't share the original. Keep private drafts, chat logs and personal information out of public issues.
 
 [MIT License](LICENSE) · Copyright © 2026 huoxuet
